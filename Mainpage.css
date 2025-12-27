@@ -1,0 +1,113 @@
+body{
+  background-color:black;
+}
+.Hello{
+  font-size: 40px;
+  border:4px solid #1D3557;
+  color:#2ECC71;
+  display: flex;
+justify-content: center;
+align-items: center;
+
+  margin-bottom:20px;
+  background-color: black;
+}
+.coding{
+  font-size: 40px;
+  margin-bottom:50px ;
+  margin-top:10px;
+  
+}
+.chinese{
+  font-size: 40px;
+}
+.programming{
+  
+}
+.imgchineses{
+  margin-top: 10px;
+}
+a{
+  text-decoration-line: none;
+  color:#ffff;
+  border:2px solid black ;
+  border-radius:15px ;
+  font-size: 40px;
+  background-color:#1D3557;
+}
+.تجويد{
+  margin-top: 10px;
+  font-size: 40px;
+}
+iframe{
+  width:330px;
+}
+.probrief{
+  position: relative;
+  left:60px;
+  font-size:40px;
+  border:2px groove #1D3557 ;
+  width:250px;
+  color:#2ECC71;
+}
+.y{
+   
+  border:2px solid #1D3557 ;
+  color:#2ECC71;
+}
+.x{
+  border: 2px solid #1D3557;
+  color:#2ECC71;
+}
+.p{
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+align-items: center;
+color:#2ECC71;
+  border:3px solid#1D3557 ;
+}
+.q{
+  color:#2ECC71 ;
+  border:1px solid#1D3557 ;
+}
+.b{
+  color:#2ECC71;
+  border:2px solid #1D3557 ;
+}
+.w{
+  color:#2ECC71;
+  border:3px solid #1D3557
+}
+.z{
+  color:#2ECC71;
+  border:3px solid#1D3557
+}
+.s{
+  color:#2ECC71;
+  border:3px solid#1D3557
+}
+.Us{
+  color:#ffff;
+  border:2px solid #1D3557 ;
+}
+.About{
+  color:#ffff;
+  border:2px solid #1D3557 ;
+}
+.con{
+  color:#ffff;
+  border:2px solid #1D3557 ;
+}
+.phone{
+  color:#ffff;
+}
+.facebook{
+  color:#ffff; 
+}
+.Mha{
+  font:50px;
+  color:#2ECC71;
+  padding-right: 120px;
+  padding-left: 120px;
+}
